@@ -1,0 +1,21 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/supermighty/shared/skin"
+	"$bumpmap" "models/supermighty/25_zs/leather_perf"
+	"$normalmapalphaenvmapmask" 1
+	"$phong" "1"
+	"$phongexponent" "2"
+	"$phongboost" "0.01"	
+	"$phongfresnelranges"	"[1 1 1]"
+	"$nodecal" "1"
+
+	"$colorfix" "{25 25 25}"
+	"Proxies"
+	{
+		"Equals"
+		{
+			srcVar1 $colorfix
+			resultVar	$color
+		}
+	}
+}

@@ -84,7 +84,7 @@ COMPONENT.Elements = {
 }
 
 COMPONENT.ElementGroups = {
-	["ALL"] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24,},
+	["ALL"] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24,},
     ["LEFT"] = { 1, 3, 5, 7, 9, 13, 15, 17, 19, 21, 23 },
     ["RIGHT"] = { 2, 4, 6, 8, 10, 14, 16, 18, 20, 22, 24},
     ["RED1"] = { 12 },
@@ -106,24 +106,44 @@ COMPONENT.Segments = {
 	},
     Reds = {
 		Frames = {
-            [1] = "RED1",
-            [2] = "RED2",
+			[0] = "[OFF] RED1 RED2",
+            [1] = "[PASS] RED1 RED2",
+			[2] = "[OFF] RED1 RED2",
 		},
 		Sequences = {
-			ON = { 1, 0, 1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0 } --1,2,1,2,1,2,3,4,3,4,3,4 }
+			ON = { 1 }, --1,2,1,2,1,2,3,4,3,4,3,4 }
+			OFF = { 2 },
+		}
+	},
+	Reds2 = {
+		Frames = {
+			[0] = "[OFF] RED1 RED2",
+			[1] = "RED1",
+            [2] = "RED2",
+			[3] = "[OFF] RED1 RED2",
+		},
+		Sequences = {
+			ON = { 1, 0, 1, 0, 1, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0}, --1,2,1,2,1,2,3,4,3,4,3,4 }
+			OFF = { 2 },
 		}
 	},
 }
 
+COMPONENT.InputPriorities = {
+	["Emergency.Marker"] = 200,
+}
 COMPONENT.Inputs = {
 	["Emergency.Warning"] = {
-		["999"] = {
+		["MODE3"] = {
 			Mesh = "ON",
+			Reds = "OFF",
+			Reds2 = "ON"
 		},
 	},
-    ["Emergency.Auxiliary"] = {
-		["REDS"] = {
+    ["Emergency.Marker"] = {
+		["ON"] = {
 			Reds = "ON",
+			Reds2 = "ON"
 		},
 	}, 
 }

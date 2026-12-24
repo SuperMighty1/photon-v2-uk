@@ -1,0 +1,11 @@
+"unlitGeneric"
+{
+                "$basetexture" "photon/lights/zs_bloom1"
+	"$translucent" "1"
+	"$nocull" "0"
+	"$additive" 1
+	"$alpha" 1
+	"$decal" "1"
+}
+
+

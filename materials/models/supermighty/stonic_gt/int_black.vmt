@@ -1,0 +1,25 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/supermighty/shared/skin"
+	"$bumpmap" "models/supermighty/shared/skin_nm"
+    $surfaceprop "metal"
+	"$envmap" env_cubemap
+	"$nocull" "1"
+	"$envmaptint" "[0.005 0.005 0.005]"
+	"$envmapmasknormalmapalpha" "1"
+    $phong "1"
+    $phongexponent "4"
+    $phongboost "1"
+    $phongfresnelranges "[.05 .3 1]"
+	"$alphatest" "1"
+	"$allowalphatocoverage" "1"
+	"$colorfix" "{20 20 20}"
+	"Proxies"
+	{
+		"Equals"
+		{
+			srcVar1 $colorfix
+			resultVar	$color
+		}
+	}
+}

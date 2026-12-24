@@ -1,0 +1,11 @@
+"UnlitGeneric"
+{
+	"$basetexture" "models/supermighty/shared/skin"
+	"$translucent" "0"
+	"$nocull" "0"
+	"$additive" 1
+	"$alpha" 0
+	"$decal" 0
+}
+
+
