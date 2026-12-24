@@ -45,8 +45,8 @@ COMPONENT.Elements = {
 }
 
 COMPONENT.ElementGroups = {
-	["RIGHT"] = { 1, 3, 6 },
-	["LEFT"] = { 2, 4, 5 },
+	["RIGHT"] = { 1, 3, 6, 8 },
+	["LEFT"] = { 2, 4, 5, 7},
 }
 
 local sequence = Photon2.SequenceBuilder.New
@@ -67,10 +67,7 @@ COMPONENT.Segments = {
 
 COMPONENT.Inputs = {
 	["Emergency.Warning"] = {
-		["MODE1"] = {
-			Mesh = "ON",
-		},
-		["FRONT"] = {
+		["MODE3"] = {
 			Mesh = "ON",
 		},
 	},

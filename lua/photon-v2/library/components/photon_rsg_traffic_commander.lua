@@ -218,18 +218,18 @@ COMPONENT.Segments = {
 
 COMPONENT.Inputs = {
 	["Emergency.Warning"] = {
-		["999"] = {
+		["MODE3"] = {
 			TA = "POLSLOW",
 		},
 	},
 	["Emergency.Directional"] = {
-		["MB_RIGHT"] = {
+		["RIGHT"] = {
 			TA = "RIGHT",
 		},
-		["MB_LEFT"] = {
+		["LEFT"] = {
 			TA = "LEFT",
 		},
-		["MB_SLOW"] = {
+		["CENOUT"] = {
 			TA = "POLSLOW",
 		},
 	},
